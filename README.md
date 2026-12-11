@@ -5,8 +5,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/ArchandS/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0804-unique-morse-code-words](https://github.com/ArchandS/Leetcode/tree/master/0804-unique-morse-code-words) |
 ## Binary Search
 |  |
 | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/ArchandS/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+## Hash Table
+|  |
+| ------- |
+| [0804-unique-morse-code-words](https://github.com/ArchandS/Leetcode/tree/master/0804-unique-morse-code-words) |
+## String
+|  |
+| ------- |
+| [0804-unique-morse-code-words](https://github.com/ArchandS/Leetcode/tree/master/0804-unique-morse-code-words) |
 <!---LeetCode Topics End-->
