@@ -18,4 +18,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0804-unique-morse-code-words](https://github.com/ArchandS/Leetcode/tree/master/0804-unique-morse-code-words) |
+| [2278-percentage-of-letter-in-string](https://github.com/ArchandS/Leetcode/tree/master/2278-percentage-of-letter-in-string) |
 <!---LeetCode Topics End-->
