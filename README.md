@@ -62,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ArchandS/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Math
+|  |
+| ------- |
+| [0728-self-dividing-numbers](https://github.com/ArchandS/Leetcode/tree/master/0728-self-dividing-numbers) |
 <!---LeetCode Topics End-->
