@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/ArchandS/Leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/ArchandS/Leetcode/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ArchandS/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ArchandS/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ArchandS/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -37,11 +38,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/ArchandS/Leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/ArchandS/Leetcode/tree/master/0075-sort-colors) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ArchandS/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0015-3sum](https://github.com/ArchandS/Leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/ArchandS/Leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/ArchandS/Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ArchandS/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ArchandS/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -69,4 +72,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0728-self-dividing-numbers](https://github.com/ArchandS/Leetcode/tree/master/0728-self-dividing-numbers) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ArchandS/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ArchandS/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
