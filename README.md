@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/ArchandS/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ArchandS/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3668-restore-finishing-order](https://github.com/ArchandS/Leetcode/tree/master/3668-restore-finishing-order) |
+| [3842-toggle-light-bulbs](https://github.com/ArchandS/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0804-unique-morse-code-words](https://github.com/ArchandS/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [3668-restore-finishing-order](https://github.com/ArchandS/Leetcode/tree/master/3668-restore-finishing-order) |
+| [3842-toggle-light-bulbs](https://github.com/ArchandS/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/ArchandS/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ArchandS/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ArchandS/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3842-toggle-light-bulbs](https://github.com/ArchandS/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -96,5 +99,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [3842-toggle-light-bulbs](https://github.com/ArchandS/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/ArchandS/Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
