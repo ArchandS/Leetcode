@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/ArchandS/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/ArchandS/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ArchandS/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ArchandS/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ArchandS/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ArchandS/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3668-restore-finishing-order](https://github.com/ArchandS/Leetcode/tree/master/3668-restore-finishing-order) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0804-unique-morse-code-words](https://github.com/ArchandS/Leetcode/tree/master/0804-unique-morse-code-words) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ArchandS/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3668-restore-finishing-order](https://github.com/ArchandS/Leetcode/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/ArchandS/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/ArchandS/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1844-replace-all-digits-with-characters](https://github.com/ArchandS/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ArchandS/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ArchandS/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2278-percentage-of-letter-in-string](https://github.com/ArchandS/Leetcode/tree/master/2278-percentage-of-letter-in-string) |
 | [3110-score-of-a-string](https://github.com/ArchandS/Leetcode/tree/master/3110-score-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/ArchandS/Leetcode/tree/master/3894-traffic-signal-color) |
@@ -101,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/ArchandS/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/ArchandS/Leetcode/tree/master/3894-traffic-signal-color) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ArchandS/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
