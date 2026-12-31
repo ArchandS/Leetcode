@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ArchandS/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArchandS/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2278-percentage-of-letter-in-string](https://github.com/ArchandS/Leetcode/tree/master/2278-percentage-of-letter-in-string) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/ArchandS/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3110-score-of-a-string](https://github.com/ArchandS/Leetcode/tree/master/3110-score-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/ArchandS/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Sorting
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ArchandS/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/ArchandS/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ArchandS/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/ArchandS/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ArchandS/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Ternary Search
 |  |
@@ -108,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArchandS/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Greedy
+|  |
+| ------- |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/ArchandS/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 <!---LeetCode Topics End-->
