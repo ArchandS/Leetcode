@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/ArchandS/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ArchandS/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/ArchandS/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1537-get-the-maximum-score](https://github.com/ArchandS/Leetcode/tree/master/1537-get-the-maximum-score) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ArchandS/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArchandS/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ArchandS/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/ArchandS/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ArchandS/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/ArchandS/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1537-get-the-maximum-score](https://github.com/ArchandS/Leetcode/tree/master/1537-get-the-maximum-score) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ArchandS/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ArchandS/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ArchandS/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -113,5 +115,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1537-get-the-maximum-score](https://github.com/ArchandS/Leetcode/tree/master/1537-get-the-maximum-score) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ArchandS/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1537-get-the-maximum-score](https://github.com/ArchandS/Leetcode/tree/master/1537-get-the-maximum-score) |
 <!---LeetCode Topics End-->
